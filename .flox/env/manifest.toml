@@ -1,0 +1,14 @@
+version = 1
+
+[include]
+environments = [
+  { remote = "zmitchell/zig"}
+]
+
+[build.ziggy]
+description = "A data serialization language for expressing clear API messages, config files, etc."
+command = """
+  mkdir -p "$out"
+  zig build -Doptimize=ReleaseFast --prefix "$out"
+"""
+version = "0.1.0"

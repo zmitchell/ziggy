@@ -1,0 +1,274 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "version": 1,
+    "install": {
+      "zig": {
+        "pkg-path": "zig",
+        "version": "0.15.2"
+      },
+      "zls": {
+        "pkg-path": "zls"
+      }
+    },
+    "hook": {
+      "on-activate": "  export PATH=\"$PWD/zig-out/bin:$PATH\"\n"
+    },
+    "profile": {
+      "fish": "  abbr wb \"zig build --watch -fincremental -Dno_install=true\"\n"
+    },
+    "options": {
+      "systems": [
+        "x86_64-linux",
+        "aarch64-linux",
+        "aarch64-darwin"
+      ]
+    },
+    "build": {
+      "ziggy": {
+        "command": "  mkdir -p \"$out\"\n  zig build -Doptimize=ReleaseFast --prefix \"$out\"\n",
+        "version": "0.1.0",
+        "description": "A data serialization language for expressing clear API messages, config files, etc."
+      }
+    }
+  },
+  "packages": [
+    {
+      "attr_path": "zig",
+      "broken": false,
+      "derivation": "/nix/store/xy67fjhafb4r776md5mf9ms3swamflvj-zig-0.15.2.drv",
+      "description": "General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software",
+      "install_id": "zig",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "name": "zig-0.15.2",
+      "pname": "zig",
+      "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "rev_count": 940249,
+      "rev_date": "2026-02-04T09:32:58Z",
+      "scrape_date": "2026-02-06T04:38:28.300092Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.15.2",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/a6l0kp7r16ac4nf07133xg0nlzzv4g5v-zig-0.15.2-doc",
+        "out": "/nix/store/k9hhmnr65n8jf93iiwbkwbmwxrjnbw0h-zig-0.15.2"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "zig",
+      "broken": false,
+      "derivation": "/nix/store/m79avjdbs10yca08s0rzzmibawqsrd38-zig-0.15.2.drv",
+      "description": "General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software",
+      "install_id": "zig",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "name": "zig-0.15.2",
+      "pname": "zig",
+      "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "rev_count": 940249,
+      "rev_date": "2026-02-04T09:32:58Z",
+      "scrape_date": "2026-02-06T05:08:47.577506Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.15.2",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/8z2y1b2b397mqpk5p0b9zchn6yfdibw3-zig-0.15.2-doc",
+        "out": "/nix/store/blyn3q5im6mwjp9rvdkcrcs9fqqn6qip-zig-0.15.2"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "zig",
+      "broken": false,
+      "derivation": "/nix/store/im7n9kwp85ahfpyxrm5h1hl67h90s8p9-zig-0.15.2.drv",
+      "description": "General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software",
+      "install_id": "zig",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "name": "zig-0.15.2",
+      "pname": "zig",
+      "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "rev_count": 940249,
+      "rev_date": "2026-02-04T09:32:58Z",
+      "scrape_date": "2026-02-06T06:09:21.654877Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.15.2",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "doc": "/nix/store/wvyjvlbhib0ccmqsmq2s388k2k1zc8kc-zig-0.15.2-doc",
+        "out": "/nix/store/9cva8y1f58wxmja5lf16sa8s32qfj3hk-zig-0.15.2"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "zls",
+      "broken": false,
+      "derivation": "/nix/store/4i03ygnp4ivks13n36sp4fsw00sxiqlk-zls-0.15.1.drv",
+      "description": "Zig LSP implementation + Zig Language Server",
+      "install_id": "zls",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "name": "zls-0.15.1",
+      "pname": "zls",
+      "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "rev_count": 940249,
+      "rev_date": "2026-02-04T09:32:58Z",
+      "scrape_date": "2026-02-06T04:38:28.448064Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.15.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/7y33xkyjqfs0a5v25n0il77cf2ngpfkc-zls-0.15.1"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "zls",
+      "broken": false,
+      "derivation": "/nix/store/7ny2h9vxsz0bs7ijiqm91garsz6zsssg-zls-0.15.1.drv",
+      "description": "Zig LSP implementation + Zig Language Server",
+      "install_id": "zls",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "name": "zls-0.15.1",
+      "pname": "zls",
+      "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "rev_count": 940249,
+      "rev_date": "2026-02-04T09:32:58Z",
+      "scrape_date": "2026-02-06T05:08:47.784057Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.15.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/i78d1f4zav0cgmsfmx3f64kzqcrba1ng-zls-0.15.1"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "zls",
+      "broken": false,
+      "derivation": "/nix/store/1pka9fg65qd5yl41gf8msbhw50l7lshw-zls-0.15.1.drv",
+      "description": "Zig LSP implementation + Zig Language Server",
+      "install_id": "zls",
+      "license": "MIT",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "name": "zls-0.15.1",
+      "pname": "zls",
+      "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+      "rev_count": 940249,
+      "rev_date": "2026-02-04T09:32:58Z",
+      "scrape_date": "2026-02-06T06:09:21.867097Z",
+      "stabilities": [
+        "staging",
+        "unstable"
+      ],
+      "unfree": false,
+      "version": "0.15.1",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/0c4x2w0x77ribj5lya3zgs18qkag31nf-zls-0.15.1"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ],
+  "compose": {
+    "composer": {
+      "version": 1,
+      "options": {},
+      "build": {
+        "ziggy": {
+          "command": "  mkdir -p \"$out\"\n  zig build -Doptimize=ReleaseFast --prefix \"$out\"\n",
+          "version": "0.1.0",
+          "description": "A data serialization language for expressing clear API messages, config files, etc."
+        }
+      },
+      "include": {
+        "environments": [
+          {
+            "remote": "zmitchell/zig"
+          }
+        ]
+      }
+    },
+    "include": [
+      {
+        "manifest": {
+          "version": 1,
+          "install": {
+            "zig": {
+              "pkg-path": "zig",
+              "version": "0.15.2"
+            },
+            "zls": {
+              "pkg-path": "zls"
+            }
+          },
+          "hook": {
+            "on-activate": "  export PATH=\"$PWD/zig-out/bin:$PATH\"\n"
+          },
+          "profile": {
+            "fish": "  abbr wb \"zig build --watch -fincremental -Dno_install=true\"\n"
+          },
+          "options": {
+            "systems": [
+              "x86_64-linux",
+              "aarch64-linux",
+              "aarch64-darwin"
+            ]
+          }
+        },
+        "name": "zig",
+        "descriptor": {
+          "remote": "zmitchell/zig"
+        }
+      }
+    ],
+    "warnings": []
+  }
+}
